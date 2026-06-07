@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "618322786023",
+    "project_id": "ewallet-71efe",
+    "storage_bucket": "ewallet-71efe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:618322786023:android:a937139ac2e51766ca1442",
+        "android_client_info": {
+          "package_name": "com.example.ewallet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmuqquAqh2o_1SxjvWLOYuvyt4O6-U9iY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
